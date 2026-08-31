@@ -1,0 +1,939 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="أيمن أبوزيد | ALAMBRATOR — مطور برمجيات ومتخصص أمن سيبراني. تطوير مواقع وتطبيقات Android، اختبار أمني أخلاقي، تحليل البرمجيات الخبيثة، وتأمين أنظمة Android." />
+  <meta name="keywords" content="ALAMBRATOR, أيمن أبوزيد, Software Developer, Cybersecurity, Ethical Hacking, Android Security, Malware Analysis, Java, Python, JavaScript" />
+  <meta name="author" content="أيمن أبوزيد | ALAMBRATOR" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="أيمن أبوزيد | ALAMBRATOR | Software Developer & Cybersecurity Specialist" />
+  <meta property="og:description" content="مطور برمجيات ومتخصص أمن سيبراني — تطوير ويب، Android، أدوات برمجية، اختبار أمني أخلاقي وتحليل البرمجيات." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://alambrator100k.github.io/" />
+  <meta property="og:image" content="https://avatars.githubusercontent.com/u/153395613?v=4" />
+  <meta property="og:locale" content="ar_EG" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="ALAMBRATOR | أيمن أبوزيد" />
+  <meta name="twitter:description" content="Software Developer & Cybersecurity Specialist" />
+  <meta name="twitter:image" content="https://avatars.githubusercontent.com/u/153395613?v=4" />
+
+  <title>أيمن أبوزيد | ALAMBRATOR | Software Developer & Cybersecurity Specialist</title>
+
+  <!-- Favicon -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚡</text></svg>" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeG2zYx3I3+6z5z5z5z5z5z5z5z5z5z5z5z5z5z5z5z5z5z5z5" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="styles.css" />
+
+  <!-- Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "أيمن أبوزيد",
+    "alternateName": "ALAMBRATOR",
+    "jobTitle": "Software Developer & Cybersecurity Specialist",
+    "url": "https://github.com/Alambrator100k",
+    "image": "https://avatars.githubusercontent.com/u/153395613?v=4",
+    "sameAs": [
+      "https://github.com/Alambrator100k",
+      "https://youtube.com/@alambrator_as",
+      "https://www.facebook.com/profile.php?id=100074719984976",
+      "https://www.tiktok.com/@as_1k_as",
+      "https://t.me/as_bot_as"
+    ],
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "الإسكندرية",
+      "addressCountry": "مصر"
+    },
+    "knowsAbout": ["Java", "Python", "JavaScript", "HTML", "CSS", "Android Development", "Ethical Hacking", "Penetration Testing", "Malware Analysis", "Android Security"]
+  }
+  </script>
+</head>
+<body data-theme="cyber-blue">
+
+  <!-- Loading Screen -->
+  <div id="loader" class="loader" aria-hidden="true">
+    <div class="loader-content">
+      <div class="loader-logo">ALAMBRATOR</div>
+      <div class="loader-terminal">
+        <span class="loader-line" id="loader-text">Initializing Portfolio...</span>
+      </div>
+      <div class="loader-bar"><div class="loader-progress"></div></div>
+    </div>
+  </div>
+
+  <!-- Scroll Progress -->
+  <div class="scroll-progress" id="scroll-progress" role="progressbar" aria-valuemin="0" aria-valuemax="100"></div>
+
+  <!-- Navigation -->
+  <header class="header" id="header">
+    <nav class="nav container" aria-label="القائمة الرئيسية">
+      <a href="#home" class="nav-logo" aria-label="ALAMBRATOR Home">
+        <span class="logo-bracket">&lt;</span>ALAMBRATOR<span class="logo-bracket">/&gt;</span>
+      </a>
+
+      <div class="nav-menu" id="nav-menu">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link active">الرئيسية</a></li>
+          <li><a href="#about" class="nav-link">من أنا</a></li>
+          <li><a href="#skills" class="nav-link">المهارات</a></li>
+          <li><a href="#experience" class="nav-link">الخبرات</a></li>
+          <li><a href="#projects" class="nav-link">المشاريع</a></li>
+          <li><a href="#security" class="nav-link">الأمن</a></li>
+          <li><a href="#services" class="nav-link">الخدمات</a></li>
+          <li><a href="#tools" class="nav-link">الأدوات</a></li>
+          <li><a href="#github" class="nav-link">GitHub</a></li>
+          <li><a href="#contact" class="nav-link">تواصل</a></li>
+        </ul>
+      </div>
+
+      <div class="nav-actions">
+        <button class="theme-btn" id="theme-btn" aria-label="تغيير السمة" title="تغيير السمة">
+          <i class="fas fa-palette"></i>
+        </button>
+        <button class="lang-btn" id="lang-btn" aria-label="تبديل اللغة">EN</button>
+        <button class="nav-toggle" id="nav-toggle" aria-label="فتح القائمة" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Theme Switcher Panel -->
+  <div class="theme-panel" id="theme-panel" aria-hidden="true">
+    <div class="theme-panel-header">
+      <span>اختر السمة</span>
+      <button class="theme-close" id="theme-close" aria-label="إغلاق"><i class="fas fa-times"></i></button>
+    </div>
+    <div class="theme-options">
+      <button class="theme-option active" data-theme="cyber-blue"><span class="theme-swatch cyber-blue"></span>Cyber Blue</button>
+      <button class="theme-option" data-theme="midnight"><span class="theme-swatch midnight"></span>Midnight</button>
+      <button class="theme-option" data-theme="neon-cyan"><span class="theme-swatch neon-cyan"></span>Neon Cyan</button>
+      <button class="theme-option" data-theme="purple-hacker"><span class="theme-swatch purple-hacker"></span>Purple Hacker</button>
+      <button class="theme-option" data-theme="light-pro"><span class="theme-swatch light-pro"></span>Light Professional</button>
+    </div>
+  </div>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero section" id="home">
+      <div class="hero-bg">
+        <div class="cyber-grid"></div>
+        <canvas id="particles-canvas" aria-hidden="true"></canvas>
+      </div>
+
+      <div class="container hero-container">
+        <div class="hero-content">
+          <div class="hero-badge">
+            <span class="badge-dot"></span>
+            Available for projects
+          </div>
+
+          <h1 class="hero-title">
+            <span class="glitch-name" data-text="ALAMBRATOR">ALAMBRATOR</span>
+          </h1>
+          <p class="hero-subtitle">أيمن أبوزيد</p>
+          <p class="hero-role">
+            <span class="role-item">Software Developer</span>
+            <span class="role-sep">|</span>
+            <span class="role-item">Cybersecurity Specialist</span>
+            <span class="role-sep">|</span>
+            <span class="role-item">Security Researcher</span>
+          </p>
+
+          <p class="hero-desc">
+            أطوّر مواقع وتطبيقات وأدوات برمجية، وأعمل على تحليل الأنظمة والبرمجيات واختبار أمانها وحمايتها، مع اهتمام خاص بأمن تطبيقات Android وتحليل البرمجيات المشبوهة.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">
+              <i class="fas fa-rocket"></i>
+              استكشف أعمالي
+            </a>
+            <a href="#contact" class="btn btn-outline">
+              <i class="fas fa-paper-plane"></i>
+              تواصل معي
+            </a>
+            <a href="https://github.com/Alambrator100k" target="_blank" rel="noopener" class="btn btn-ghost">
+              <i class="fab fa-github"></i>
+              GitHub
+            </a>
+          </div>
+
+          <div class="hero-tech-orbit" aria-hidden="true">
+            <span class="orbit-item" style="--i:0">&lt;/&gt;</span>
+            <span class="orbit-item" style="--i:1">{ }</span>
+            <span class="orbit-item" style="--i:2">()</span>
+            <span class="orbit-item" style="--i:3">Java</span>
+            <span class="orbit-item" style="--i:4">Python</span>
+            <span class="orbit-item" style="--i:5">JS</span>
+            <span class="orbit-item" style="--i:6">HTML</span>
+            <span class="orbit-item" style="--i:7">CSS</span>
+            <span class="orbit-item" style="--i:8">Android</span>
+            <span class="orbit-item" style="--i:9">Security</span>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="avatar-frame">
+            <div class="avatar-ring"></div>
+            <div class="avatar-glow"></div>
+            <img
+              src="https://avatars.githubusercontent.com/u/153395613?v=4"
+              alt="أيمن أبوزيد - ALAMBRATOR"
+              class="avatar-img"
+              id="avatar-img"
+              width="280"
+              height="280"
+              loading="eager"
+            />
+            <div class="avatar-particles" aria-hidden="true"></div>
+          </div>
+
+          <div class="hero-info-card glass-card">
+            <div class="info-row"><span>الاسم</span><strong>أيمن أبوزيد</strong></div>
+            <div class="info-row"><span>اللقب</span><strong>ALAMBRATOR</strong></div>
+            <div class="info-row"><span>الموقع</span><strong>الإسكندرية، مصر</strong></div>
+            <div class="info-row"><span>التخصص</span><strong>Software & Cybersecurity</strong></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="scroll-indicator" aria-hidden="true">
+        <span>Scroll</span>
+        <div class="scroll-line"></div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about section" id="about">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">&lt;about /&gt;</span>
+          <h2 class="section-title">من أنا؟</h2>
+          <p class="section-subtitle">نبذة احترافية عن المسار والاهتمامات</p>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-content">
+            <div class="about-text" id="about-text">
+              <p>
+                أنا <strong>أيمن أبوزيد</strong>، المعروف بـ <strong>ALAMBRATOR</strong>، مطور برمجيات ومتخصص في الأمن السيبراني من الإسكندرية، مصر.
+              </p>
+              <p>
+                أركز على بناء حلول عملية: تطوير مواقع الويب وتطبيقات Android، وتصميم أدوات برمجية، مع اهتمام عميق بتحليل الأنظمة والبرمجيات واختبار أمانها بشكل أخلاقي وقانوني.
+              </p>
+              <p>
+                أهتم بشكل خاص بأمن تطبيقات Android، وتحليل الملفات المشبوهة، واكتشاف آثار الاختراق، وتحسين إعدادات الحماية. أؤمن بأن الأمن والبرمجة متلازمان، وأن التعلم المستمر هو أساس التميز.
+              </p>
+              <p>
+                أعمل على مشاريع تجمع بين <em>البرمجة النظيفة</em> و<strong>البحث الأمني</strong>، مع الحرص على الالتزام بالمعايير الأخلاقية في كل اختبار أو تحليل أقوم به.
+              </p>
+            </div>
+
+            <div class="about-highlights">
+              <div class="highlight-item">
+                <i class="fas fa-code"></i>
+                <span>تطوير ويب وتطبيقات</span>
+              </div>
+              <div class="highlight-item">
+                <i class="fas fa-shield-alt"></i>
+                <span>اختبار أمني أخلاقي</span>
+              </div>
+              <div class="highlight-item">
+                <i class="fas fa-mobile-alt"></i>
+                <span>أمن Android</span>
+              </div>
+              <div class="highlight-item">
+                <i class="fas fa-bug"></i>
+                <span>تحليل البرمجيات</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-terminal glass-card">
+            <div class="terminal-header">
+              <span class="term-dot red"></span>
+              <span class="term-dot yellow"></span>
+              <span class="term-dot green"></span>
+              <span class="term-title">alambrator@portfolio:~</span>
+            </div>
+            <div class="terminal-body" id="about-terminal">
+              <div class="term-line"><span class="prompt">$</span> whoami</div>
+              <div class="term-line output">ALAMBRATOR</div>
+              <div class="term-line"><span class="prompt">$</span> role</div>
+              <div class="term-line output">Software Developer & Cybersecurity Specialist</div>
+              <div class="term-line"><span class="prompt">$</span> focus</div>
+              <div class="term-line output">Web • Android • Security • Tools</div>
+              <div class="term-line"><span class="prompt">$</span> location</div>
+              <div class="term-line output">Alexandria, Egypt</div>
+              <div class="term-line"><span class="prompt">$</span> <span class="cursor">_</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="skills section" id="skills">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">&lt;skills /&gt;</span>
+          <h2 class="section-title">المهارات والتقنيات</h2>
+          <p class="section-subtitle">مجالات الخبرة التقنية والأمنية</p>
+        </div>
+
+        <div class="skills-categories">
+          <div class="skill-category" data-category="programming">
+            <div class="category-header">
+              <i class="fas fa-laptop-code"></i>
+              <h3>Programming</h3>
+            </div>
+            <div class="skill-cards">
+              <button class="skill-card" data-skill="java">
+                <i class="fab fa-java"></i>
+                <span>Java</span>
+              </button>
+              <button class="skill-card" data-skill="python">
+                <i class="fab fa-python"></i>
+                <span>Python</span>
+              </button>
+              <button class="skill-card" data-skill="javascript">
+                <i class="fab fa-js"></i>
+                <span>JavaScript</span>
+              </button>
+              <button class="skill-card" data-skill="html">
+                <i class="fab fa-html5"></i>
+                <span>HTML5</span>
+              </button>
+              <button class="skill-card" data-skill="css">
+                <i class="fab fa-css3-alt"></i>
+                <span>CSS3</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="skill-category" data-category="web">
+            <div class="category-header">
+              <i class="fas fa-globe"></i>
+              <h3>Web Development</h3>
+            </div>
+            <div class="skill-cards">
+              <button class="skill-card" data-skill="frontend">
+                <i class="fas fa-desktop"></i>
+                <span>Front-End</span>
+              </button>
+              <button class="skill-card" data-skill="responsive">
+                <i class="fas fa-mobile-alt"></i>
+                <span>Responsive</span>
+              </button>
+              <button class="skill-card" data-skill="uiux">
+                <i class="fas fa-paint-brush"></i>
+                <span>UI/UX</span>
+              </button>
+              <button class="skill-card" data-skill="webapps">
+                <i class="fas fa-window-maximize"></i>
+                <span>Web Apps</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="skill-category" data-category="android">
+            <div class="category-header">
+              <i class="fab fa-android"></i>
+              <h3>Android</h3>
+            </div>
+            <div class="skill-cards">
+              <button class="skill-card" data-skill="android-dev">
+                <i class="fas fa-mobile"></i>
+                <span>Android Dev</span>
+              </button>
+              <button class="skill-card" data-skill="apk-analysis">
+                <i class="fas fa-file-code"></i>
+                <span>APK Analysis</span>
+              </button>
+              <button class="skill-card" data-skill="android-security">
+                <i class="fas fa-lock"></i>
+                <span>Android Security</span>
+              </button>
+              <button class="skill-card" data-skill="hardening">
+                <i class="fas fa-shield-virus"></i>
+                <span>Hardening</span>
+              </button>
+              <button class="skill-card" data-skill="malware-removal">
+                <i class="fas fa-virus-slash"></i>
+                <span>Malware Removal</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="skill-category" data-category="cyber">
+            <div class="category-header">
+              <i class="fas fa-user-secret"></i>
+              <h3>Cybersecurity</h3>
+            </div>
+            <div class="skill-cards">
+              <button class="skill-card" data-skill="ethical-hacking">
+                <i class="fas fa-user-shield"></i>
+                <span>Ethical Hacking</span>
+              </button>
+              <button class="skill-card" data-skill="pentest">
+                <i class="fas fa-search"></i>
+                <span>Penetration Testing</span>
+              </button>
+              <button class="skill-card" data-skill="vuln">
+                <i class="fas fa-exclamation-triangle"></i>
+                <span>Vulnerability Assessment</span>
+              </button>
+              <button class="skill-card" data-skill="malware-analysis">
+                <i class="fas fa-bug"></i>
+                <span>Malware Analysis</span>
+              </button>
+              <button class="skill-card" data-skill="incident">
+                <i class="fas fa-clipboard-list"></i>
+                <span>Incident Analysis</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Skill Modal -->
+      <div class="modal" id="skill-modal" role="dialog" aria-modal="true" aria-labelledby="skill-modal-title" hidden>
+        <div class="modal-overlay" data-close></div>
+        <div class="modal-content glass-card">
+          <button class="modal-close" data-close aria-label="إغلاق"><i class="fas fa-times"></i></button>
+          <h3 id="skill-modal-title"></h3>
+          <div class="modal-body" id="skill-modal-body"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section class="experience section" id="experience">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">&lt;experience /&gt;</span>
+          <h2 class="section-title">Experience & Expertise</h2>
+          <p class="section-subtitle">مجالات الخبرة العملية</p>
+        </div>
+
+        <div class="timeline" id="timeline">
+          <div class="timeline-item" data-aos="fade-up">
+            <div class="timeline-marker"></div>
+            <div class="timeline-content glass-card">
+              <h3>Web Development</h3>
+              <p>تطوير مواقع ويب متجاوبة وواجهات مستخدم حديثة باستخدام HTML5، CSS3، وJavaScript مع التركيز على الأداء وتجربة المستخدم.</p>
+              <div class="timeline-tags">
+                <span>HTML</span><span>CSS</span><span>JavaScript</span><span>Responsive</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="timeline-item" data-aos="fade-up">
+            <div class="timeline-marker"></div>
+            <div class="timeline-content glass-card">
+              <h3>Application Development</h3>
+              <p>بناء تطبيقات Android وأدوات برمجية بلغة Java وPython لحل مشاكل عملية وتحسين الإنتاجية.</p>
+              <div class="timeline-tags">
+                <span>Java</span><span>Python</span><span>Android</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="timeline-item" data-aos="fade-up">
+            <div class="timeline-marker"></div>
+            <div class="timeline-content glass-card">
+              <h3>Security Testing</h3>
+              <p>إجراء اختبارات اختراق أخلاقية وتقييم الثغرات الأمنية للأنظمة والتطبيقات بإذن صاحب النظام.</p>
+              <div class="timeline-tags">
+                <span>Ethical Hacking</span><span>Penetration Testing</span><span>Security Assessment</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="timeline-item" data-aos="fade-up">
+            <div class="timeline-marker"></div>
+            <div class="timeline-content glass-card">
+              <h3>Android Security</h3>
+              <p>تحليل تطبيقات Android، فحص ملفات APK، اكتشاف السلوك المشبوه، وإزالة البرمجيات الضارة وتحسين إعدادات الأمان.</p>
+              <div class="timeline-tags">
+                <span>APK Analysis</span><span>Malware Removal</span><span>Hardening</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="timeline-item" data-aos="fade-up">
+            <div class="timeline-marker"></div>
+            <div class="timeline-content glass-card">
+              <h3>Malware Analysis</h3>
+              <p>تحليل البرمجيات والملفات المشبوهة لفهم سلوكها واكتشاف آثار الاختراق وتقديم توصيات الحماية.</p>
+              <div class="timeline-tags">
+                <span>Malware Analysis</span><span>Incident Analysis</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="timeline-item" data-aos="fade-up">
+            <div class="timeline-marker"></div>
+            <div class="timeline-content glass-card">
+              <h3>Tools Development</h3>
+              <p>تصميم وتطوير أدوات برمجية مساعدة لتحسين سير العمل والأمان والإنتاجية.</p>
+              <div class="timeline-tags">
+                <span>Python</span><span>JavaScript</span><span>Utilities</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="projects section" id="projects">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">&lt;projects /&gt;</span>
+          <h2 class="section-title">المشاريع</h2>
+          <p class="section-subtitle">أعمال مختارة من التطوير والأدوات</p>
+        </div>
+
+        <div class="projects-filters" role="tablist">
+          <button class="filter-btn active" data-filter="all">الكل</button>
+          <button class="filter-btn" data-filter="web">Web</button>
+          <button class="filter-btn" data-filter="android">Android</button>
+          <button class="filter-btn" data-filter="java">Java</button>
+          <button class="filter-btn" data-filter="python">Python</button>
+          <button class="filter-btn" data-filter="javascript">JavaScript</button>
+          <button class="filter-btn" data-filter="security">Security</button>
+          <button class="filter-btn" data-filter="tools">Tools</button>
+        </div>
+
+        <div class="projects-grid" id="projects-grid">
+          <!-- Projects injected by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Cybersecurity Dashboard -->
+    <section class="security section" id="security">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">&lt;security /&gt;</span>
+          <h2 class="section-title">Cybersecurity Dashboard</h2>
+          <p class="section-subtitle">مجالات البحث والاختبار الأمني</p>
+        </div>
+
+        <div class="security-dashboard">
+          <div class="security-cards">
+            <div class="sec-card glass-card">
+              <div class="sec-icon"><i class="fas fa-user-shield"></i></div>
+              <h3>Security Testing</h3>
+              <p>اختبارات أمنية أخلاقية للأنظمة والتطبيقات</p>
+            </div>
+            <div class="sec-card glass-card">
+              <div class="sec-icon"><i class="fas fa-search-plus"></i></div>
+              <h3>Vulnerability Analysis</h3>
+              <p>تحليل الثغرات وتقييم المخاطر</p>
+            </div>
+            <div class="sec-card glass-card">
+              <div class="sec-icon"><i class="fas fa-bug"></i></div>
+              <h3>Malware Analysis</h3>
+              <p>تحليل البرمجيات والملفات المشبوهة</p>
+            </div>
+            <div class="sec-card glass-card">
+              <div class="sec-icon"><i class="fab fa-android"></i></div>
+              <h3>Android Security</h3>
+              <p>تأمين وتحليل تطبيقات Android</p>
+            </div>
+            <div class="sec-card glass-card">
+              <div class="sec-icon"><i class="fas fa-exclamation-circle"></i></div>
+              <h3>Threat Analysis</h3>
+              <p>تحليل التهديدات وآثار الاختراق</p>
+            </div>
+            <div class="sec-card glass-card">
+              <div class="sec-icon"><i class="fas fa-lock"></i></div>
+              <h3>System Hardening</h3>
+              <p>تحصين الأنظمة وتحسين الحماية</p>
+            </div>
+          </div>
+
+          <div class="security-terminal glass-card">
+            <div class="terminal-header">
+              <span class="term-dot red"></span>
+              <span class="term-dot yellow"></span>
+              <span class="term-dot green"></span>
+              <span class="term-title">security@alambrator:~</span>
+            </div>
+            <div class="terminal-body" id="security-terminal">
+              <div class="term-line">Initializing Security Profile...</div>
+              <div class="term-line">Scanning Environment...</div>
+              <div class="term-line">Analyzing Application...</div>
+              <div class="term-line">Checking Security Configuration...</div>
+              <div class="term-line success">Security Assessment Ready.</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="security-notice">
+          <i class="fas fa-info-circle"></i>
+          جميع أنشطة الاختبار الأمني تتم بشكل قانوني وأخلاقي وبإذن صريح من صاحب النظام.
+        </div>
+      </div>
+    </section>
+
+    <!-- Android Security Section -->
+    <section class="android-sec section" id="android-security">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">&lt;android-security /&gt;</span>
+          <h2 class="section-title">Android Security</h2>
+          <p class="section-subtitle">خبرة متخصصة في أمن أنظمة وتطبيقات Android</p>
+        </div>
+
+        <div class="android-grid">
+          <div class="android-card glass-card">
+            <i class="fas fa-file-code"></i>
+            <h3>تحليل تطبيقات Android</h3>
+            <p>فحص ملفات APK وفهم هيكل التطبيق وسلوكه.</p>
+          </div>
+          <div class="android-card glass-card">
+            <i class="fas fa-search"></i>
+            <h3>اكتشاف السلوك المشبوه</h3>
+            <p>رصد الأنشطة غير الطبيعية داخل التطبيقات.</p>
+          </div>
+          <div class="android-card glass-card">
+            <i class="fas fa-virus-slash"></i>
+            <h3>إزالة البرمجيات الضارة</h3>
+            <p>تنظيف الأجهزة من البرمجيات الخبيثة وآثارها.</p>
+          </div>
+          <div class="android-card glass-card">
+            <i class="fas fa-clipboard-check"></i>
+            <h3>تحليل الاختراقات</h3>
+            <p>اكتشاف آثار الاختراق وتقديم تقارير واضحة.</p>
+          </div>
+          <div class="android-card glass-card">
+            <i class="fas fa-cog"></i>
+            <h3>تحسين إعدادات الأمان</h3>
+            <p>ضبط إعدادات النظام والتطبيقات لرفع مستوى الحماية.</p>
+          </div>
+          <div class="android-card glass-card">
+            <i class="fas fa-shield-alt"></i>
+            <h3>Security Hardening</h3>
+            <p>تحصين التطبيقات والأجهزة ضد التهديدات الشائعة.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services section" id="services">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">&lt;services /&gt;</span>
+          <h2 class="section-title">الخدمات</h2>
+          <p class="section-subtitle">حلول برمجية وأمنية احترافية</p>
+        </div>
+
+        <div class="services-grid">
+          <div class="service-card glass-card">
+            <div class="service-icon"><i class="fas fa-globe"></i></div>
+            <h3>تطوير مواقع الويب</h3>
+            <p>تصميم وتطوير مواقع متجاوبة وسريعة باستخدام أحدث التقنيات.</p>
+          </div>
+          <div class="service-card glass-card">
+            <div class="service-icon"><i class="fab fa-android"></i></div>
+            <h3>تطوير تطبيقات Android</h3>
+            <p>بناء تطبيقات Android عملية وسهلة الاستخدام.</p>
+          </div>
+          <div class="service-card glass-card">
+            <div class="service-icon"><i class="fas fa-tools"></i></div>
+            <h3>تطوير أدوات برمجية</h3>
+            <p>أدوات مساعدة بلغة Python وJavaScript وJava.</p>
+          </div>
+          <div class="service-card glass-card">
+            <div class="service-icon"><i class="fab fa-java"></i></div>
+            <h3>Java Development</h3>
+            <p>تطوير حلول وتطبيقات باستخدام Java.</p>
+          </div>
+          <div class="service-card glass-card">
+            <div class="service-icon"><i class="fab fa-python"></i></div>
+            <h3>Python Development</h3>
+            <p>سكربتات وأدوات وتحليلات باستخدام Python.</p>
+          </div>
+          <div class="service-card glass-card">
+            <div class="service-icon"><i class="fab fa-js"></i></div>
+            <h3>JavaScript Development</h3>
+            <p>واجهات تفاعلية وتطبيقات ويب ديناميكية.</p>
+          </div>
+          <div class="service-card glass-card">
+            <div class="service-icon"><i class="fas fa-user-shield"></i></div>
+            <h3>Security Testing</h3>
+            <p>اختبارات أمنية أخلاقية وتقييم الثغرات.</p>
+          </div>
+          <div class="service-card glass-card">
+            <div class="service-icon"><i class="fas fa-lock"></i></div>
+            <h3>Web & Android Security</h3>
+            <p>تقييم أمني وتوصيات لتحسين الحماية.</p>
+          </div>
+          <div class="service-card glass-card">
+            <div class="service-icon"><i class="fas fa-bug"></i></div>
+            <h3>Malware Analysis</h3>
+            <p>تحليل البرمجيات المشبوهة وإزالة آثارها.</p>
+          </div>
+        </div>
+
+        <div class="services-notice">
+          <i class="fas fa-balance-scale"></i>
+          خدمات الأمن والاختبار تتم بشكل قانوني وبإذن صاحب النظام فقط.
+        </div>
+      </div>
+    </section>
+
+    <!-- Tools Section -->
+    <section class="tools section" id="tools">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">&lt;tools /&gt;</span>
+          <h2 class="section-title">Tools & Utilities</h2>
+          <p class="section-subtitle">أدوات برمجية تم تطويرها</p>
+        </div>
+
+        <div class="tools-grid" id="tools-grid">
+          <!-- Tools injected by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- GitHub Section -->
+    <section class="github section" id="github">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">&lt;github /&gt;</span>
+          <h2 class="section-title">GitHub</h2>
+          <p class="section-subtitle">الملف الشخصي والمستودعات</p>
+        </div>
+
+        <div class="github-card glass-card">
+          <div class="github-profile">
+            <img src="https://avatars.githubusercontent.com/u/153395613?v=4" alt="ALAMBRATOR GitHub" width="100" height="100" loading="lazy" />
+            <div class="github-info">
+              <h3>Alambrator100k</h3>
+              <p>𓌹𓆩꯭𝔸𝕃𝔸𝕄𝔹ℝ𝔸𝕋𝕆ℝ𓆪𓌺 — مطور برمجيات ومتخصص أمن سيبراني</p>
+              <a href="https://github.com/Alambrator100k" target="_blank" rel="noopener" class="btn btn-outline">
+                <i class="fab fa-github"></i> زيارة الملف الشخصي
+              </a>
+            </div>
+          </div>
+          <div class="github-stats" id="github-stats">
+            <div class="stat-item">
+              <span class="stat-num" data-target="30">0</span>
+              <span class="stat-label">Repositories</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-num" data-target="3">0</span>
+              <span class="stat-label">Followers</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-num">HTML / JS / Python</span>
+              <span class="stat-label">Languages</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats section" id="stats">
+      <div class="container">
+        <div class="stats-grid">
+          <div class="stat-box glass-card">
+            <span class="stat-value" data-count="true">عدة</span>
+            <span class="stat-name">مشاريع</span>
+          </div>
+          <div class="stat-box glass-card">
+            <span class="stat-value">5+</span>
+            <span class="stat-name">تقنيات أساسية</span>
+          </div>
+          <div class="stat-box glass-card">
+            <span class="stat-value">مجموعة</span>
+            <span class="stat-name">أدوات</span>
+          </div>
+          <div class="stat-box glass-card">
+            <span class="stat-value">مستمر</span>
+            <span class="stat-name">تعلم وتطوير</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Terminal -->
+    <section class="terminal-section section" id="terminal">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">&lt;terminal /&gt;</span>
+          <h2 class="section-title">ALAMBRATOR TERMINAL</h2>
+          <p class="section-subtitle">جرّب الأوامر: help • about • skills • projects • contact</p>
+        </div>
+
+        <div class="interactive-terminal glass-card">
+          <div class="terminal-header">
+            <span class="term-dot red"></span>
+            <span class="term-dot yellow"></span>
+            <span class="term-dot green"></span>
+            <span class="term-title">ALAMBRATOR Terminal</span>
+          </div>
+          <div class="terminal-output" id="term-output" aria-live="polite"></div>
+          <div class="terminal-input-line">
+            <span class="prompt">$</span>
+            <input type="text" id="term-input" autocomplete="off" spellcheck="false" aria-label="أدخل أمرًا" placeholder="اكتب أمرًا..." />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact section" id="contact">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">&lt;contact /&gt;</span>
+          <h2 class="section-title">Let's Build Something Great</h2>
+          <p class="section-subtitle">تواصل معي لمناقشة مشروعك أو طلب خدمة</p>
+        </div>
+
+        <div class="contact-grid">
+          <form class="contact-form glass-card" id="contact-form" novalidate>
+            <div class="form-group">
+              <label for="name">الاسم</label>
+              <input type="text" id="name" name="name" required placeholder="اسمك الكامل" />
+            </div>
+            <div class="form-group">
+              <label for="email">البريد الإلكتروني</label>
+              <input type="email" id="email" name="email" required placeholder="email@example.com" />
+            </div>
+            <div class="form-group">
+              <label for="subject">الموضوع</label>
+              <input type="text" id="subject" name="subject" required placeholder="موضوع الرسالة" />
+            </div>
+            <div class="form-group">
+              <label for="message">الرسالة</label>
+              <textarea id="message" name="message" rows="5" required placeholder="اكتب رسالتك هنا..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary">
+              <i class="fas fa-paper-plane"></i>
+              إرسال الرسالة
+            </button>
+            <p class="form-note">النموذج جاهز للربط مع Formspree أو Backend لاحقًا.</p>
+          </form>
+
+          <div class="contact-info">
+            <div class="contact-links">
+              <a href="https://wa.me/qr/ZXYW3OTCX35TO1" target="_blank" rel="noopener" class="contact-link">
+                <i class="fab fa-whatsapp"></i>
+                <span>WhatsApp</span>
+              </a>
+              <a href="https://t.me/as_bot_as" target="_blank" rel="noopener" class="contact-link">
+                <i class="fab fa-telegram"></i>
+                <span>Telegram</span>
+              </a>
+              <a href="https://github.com/Alambrator100k" target="_blank" rel="noopener" class="contact-link">
+                <i class="fab fa-github"></i>
+                <span>GitHub</span>
+              </a>
+              <a href="https://youtube.com/@alambrator_as" target="_blank" rel="noopener" class="contact-link">
+                <i class="fab fa-youtube"></i>
+                <span>YouTube</span>
+              </a>
+            </div>
+
+            <div class="social-grid">
+              <a href="https://www.facebook.com/profile.php?id=100074719984976" target="_blank" rel="noopener" class="social-btn" title="Facebook">
+                <i class="fab fa-facebook-f"></i>
+              </a>
+              <a href="https://www.tiktok.com/@as_1k_as" target="_blank" rel="noopener" class="social-btn" title="TikTok">
+                <i class="fab fa-tiktok"></i>
+              </a>
+              <a href="https://whatsapp.com/channel/0029Vasyo14F6sn0brA3PY0T" target="_blank" rel="noopener" class="social-btn" title="WhatsApp Channel">
+                <i class="fab fa-whatsapp"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-brand">
+          <span class="footer-logo">&lt;ALAMBRATOR /&gt;</span>
+          <p>أيمن أبوزيد</p>
+          <p class="footer-role">Software Developer & Cybersecurity Specialist</p>
+        </div>
+        <div class="footer-links">
+          <a href="#home">الرئيسية</a>
+          <a href="#about">من أنا</a>
+          <a href="#projects">المشاريع</a>
+          <a href="#services">الخدمات</a>
+          <a href="#contact">تواصل</a>
+        </div>
+        <div class="footer-social">
+          <a href="https://github.com/Alambrator100k" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a>
+          <a href="https://youtube.com/@alambrator_as" target="_blank" rel="noopener" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+          <a href="https://t.me/as_bot_as" target="_blank" rel="noopener" aria-label="Telegram"><i class="fab fa-telegram"></i></a>
+          <a href="https://wa.me/qr/ZXYW3OTCX35TO1" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 ALAMBRATOR — All Rights Reserved</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ALAMBRATOR BOT -->
+  <div class="bot-container" id="bot-container">
+    <button class="bot-toggle" id="bot-toggle" aria-label="فتح المساعد">
+      <div class="bot-avatar">
+        <i class="fas fa-robot"></i>
+        <span class="bot-pulse"></span>
+      </div>
+    </button>
+    <div class="bot-window" id="bot-window" hidden>
+      <div class="bot-header">
+        <span><i class="fas fa-robot"></i> ALAMBRATOR BOT</span>
+        <button class="bot-close" id="bot-close" aria-label="إغلاق"><i class="fas fa-times"></i></button>
+      </div>
+      <div class="bot-messages" id="bot-messages">
+        <div class="bot-msg bot">مرحبًا! أنا مساعد ALAMBRATOR. اختر قسمًا لمعرفة المزيد.</div>
+      </div>
+      <div class="bot-actions">
+        <button data-topic="about">About Me</button>
+        <button data-topic="skills">Skills</button>
+        <button data-topic="projects">Projects</button>
+        <button data-topic="services">Services</button>
+        <button data-topic="cyber">Cybersecurity</button>
+        <button data-topic="contact">Contact</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
